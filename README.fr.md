@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://pichubot.com/"><img src="images/accueil-fr.png" width="100%" alt="pichubot : ton pichu bosse pour toi, sur tous tes appareils"></a></p>
 
-<p align="center"><b><a href="https://app.pichubot.com">Essayer gratuitement</a></b> · <a href="https://pichubot.com/telecharger">Télécharger</a> · <a href="https://pichubot.com/">Site</a> · <a href="https://pichubot.com/feuille-de-route">Feuille de route</a> · <a href="https://x.com/pichubotapp">X</a></p>
+<p align="center"><b>Bientôt disponible</b> · <a href="https://pichubot.com/">Site</a> · <a href="https://pichubot.com/feuille-de-route">Feuille de route</a> · <a href="https://x.com/pichubotapp">X</a></p>
 
 Un pichu, c'est un assistant IA à toi, avec un nom, une forme et une couleur. Il a son propre ordinateur dans le cloud, se souvient de ce que tu fais, et t'écrit de lui-même quand quelque chose mérite ton attention.
 
@@ -26,13 +26,9 @@ Un rendez-vous demain, un courriel qui attend, une tâche qui traîne : ils t'é
 
 Pour envoyer un e-mail, supprimer ou payer, un pichu doit te montrer exactement ce qu'il va faire et attendre ton accord. Une IA peut se tromper : relis ce qui compte.
 
-## Installer pichubot
+## Bientôt disponible
 
-- **Mac, Windows, Android :** [télécharge l'app](https://pichubot.com/telecharger) · [nouveautés](../../releases)
-- **iPhone :** l'app n'est pas encore sortie, pichubot s'ouvre dans ton [navigateur](https://app.pichubot.com)
-- **Partout ailleurs :** [ouvre-le dans ton navigateur](https://app.pichubot.com), rien à installer
-
-14 jours gratuits sans carte, puis 24,99 € TTC par mois. L'IA n'est pas comprise dans le prix. Sur Mac, l'app marche aussi sans compte et gratuitement avec ta clé d'API, sans les fonctions du cloud.
+pichubot est encore en test avant d'ouvrir à tout le monde. Il est prévu sur Mac, Windows, iPhone, Android et dans le navigateur. Suis [@pichubotapp](https://x.com/pichubotapp) pour savoir quand ça ouvre.
 
 ## Nous parler
 
