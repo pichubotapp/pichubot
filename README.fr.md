@@ -28,7 +28,7 @@ Pour envoyer un e-mail, supprimer ou payer, un pichu doit te montrer exactement 
 
 ## Installer pichubot
 
-- **Mac, Windows, Android :** [télécharge l'app](https://pichubot.com/telecharger)
+- **Mac, Windows, Android :** [télécharge l'app](https://pichubot.com/telecharger) · [nouveautés](../../releases)
 - **iPhone :** l'app n'est pas encore sortie, pichubot s'ouvre dans ton [navigateur](https://app.pichubot.com)
 - **Partout ailleurs :** [ouvre-le dans ton navigateur](https://app.pichubot.com), rien à installer
 
@@ -40,6 +40,6 @@ Pour envoyer un e-mail, supprimer ou payer, un pichu doit te montrer exactement 
 
 ## C'est open source ?
 
-Non. Ce dépôt est la page publique de pichubot : nouveautés, bugs et idées. Le code de l'app est privé. La façon dont tes données sont traitées est expliquée dans la [politique de confidentialité](https://pichubot.com/confidentialite).
+Non. Ce dépôt est la page publique de pichubot : nouveautés, bugs et idées. Le code de l'app est privé. L'app Mac est écrite en Swift, et pichubot est construit avec [Claude](https://claude.com/claude-code). La façon dont tes données sont traitées est expliquée dans la [politique de confidentialité](https://pichubot.com/confidentialite).
 
 © 2026 pichubot. Tous droits réservés. Claude, ChatGPT, Gemini, Grok et Mistral appartiennent à leurs propriétaires respectifs, et pichubot ne leur est pas affilié.

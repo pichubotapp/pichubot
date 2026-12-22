@@ -28,7 +28,7 @@ To send an email, delete something or pay, a pichu has to show you exactly what 
 
 ## Get pichubot
 
-- **Mac, Windows, Android:** [download the app](https://pichubot.com/telecharger?lang=en)
+- **Mac, Windows, Android:** [download the app](https://pichubot.com/telecharger?lang=en) · [what's new](../../releases)
 - **iPhone:** the app isn't out yet, pichubot opens in your [browser](https://app.pichubot.com)
 - **Anywhere else:** [open it in your browser](https://app.pichubot.com), nothing to install
 
@@ -40,6 +40,6 @@ To send an email, delete something or pay, a pichu has to show you exactly what 
 
 ## Is it open source?
 
-No. This repository is pichubot's public home: news, bug reports and ideas. The app's source code is private. How your data is handled is explained in the [privacy policy](https://pichubot.com/confidentialite?lang=en).
+No. This repository is pichubot's public home: news, bug reports and ideas. The app's source code is private. The Mac app is written in Swift, and pichubot is built with [Claude](https://claude.com/claude-code). How your data is handled is explained in the [privacy policy](https://pichubot.com/confidentialite?lang=en).
 
 © 2026 pichubot. All rights reserved. Claude, ChatGPT, Gemini, Grok and Mistral belong to their respective owners, and pichubot is not affiliated with them.
