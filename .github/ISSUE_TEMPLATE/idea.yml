@@ -1,0 +1,10 @@
+name: Idea · Idée
+description: Something you'd like pichubot to do · Ce que tu aimerais que pichubot fasse
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: What would you like to do? · Qu'aimerais-tu pouvoir faire ?
+      description: The need matters more than the solution · Le besoin compte plus que la solution
+    validations: {required: true}

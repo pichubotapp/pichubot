@@ -1,0 +1,26 @@
+name: Bug
+description: Something doesn't work · Quelque chose ne marche pas
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public: no password, API key, email address or private conversation, including in screenshots.
+        Cette page est publique : aucun mot de passe, clé d'API, adresse e-mail ni conversation privée, même dans une capture.
+  - type: textarea
+    id: probleme
+    attributes:
+      label: What happens? · Que se passe-t-il ?
+      description: What you did, what you expected, what you got · Ce que tu as fait, ce que tu attendais, ce que tu as eu
+    validations: {required: true}
+  - type: dropdown
+    id: appareil
+    attributes:
+      label: Device · Appareil
+      options: [Mac, Windows, Android, "iPhone (browser · navigateur)", "Browser · Navigateur"]
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes:
+      label: App version · Version de l'app
+      placeholder: "2.0.1"
